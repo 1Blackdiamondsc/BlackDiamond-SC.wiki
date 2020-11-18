@@ -1,0 +1,1 @@
+[Solidity UML Diagram](https://etherscan.io/viewsvg?t=1&a=0x1125a7A5978614b4b1835029410d8D96A76Cd5B6)
